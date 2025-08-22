@@ -1,0 +1,15 @@
+.home{
+    display: flex;
+}
+
+.home-content{
+    width: 100%;
+    background-color: #d6d6d607;
+    padding: 20px;
+}
+
+.home-top-bar{
+    display: flex;
+    align-items: center;
+}
+
